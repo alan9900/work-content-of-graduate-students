@@ -1,0 +1,74 @@
+{
+  "thermalNodes": 66,
+  "dynamicStates": 35,
+  "algebraicNodes": 29,
+  "fixedTemperatureNodes": 2,
+  "fastestTimeConstant_s": 0.18327741947184431,
+  "slowestTimeConstant_s": 1242.0093060750903,
+  "maxSteadyNodeError_C": 0.0049806201074176215,
+  "maxStepError_C": 0.18309244200202102,
+  "stepChannels": [
+    "winding_hotspot_C",
+    "winding_average_C",
+    "magnet_C",
+    "rotor_yoke_C",
+    "stator_yoke_C",
+    "housing_C",
+    "coolant_outlet_C"
+  ],
+  "stepErrorByChannel_C": [
+    0.16061553056110256,
+    0.18309244200202102,
+    0.018092510548086693,
+    0.018166140701040945,
+    0.057350528241002507,
+    0.029578668542086461,
+    0.012689613065944627
+  ],
+  "initialNodeTemperature_C": 25,
+  "ambient_C": 25,
+  "coolantInlet_C": 25,
+  "coolantFlow_L_min": 6.5,
+  "thermalMatrixReference_C": 65,
+  "windingResistanceReference_C": 65,
+  "thermalClosure": {
+    "generated_J": 307489.74416689953,
+    "coolant_J": 202988.7503434002,
+    "ambient_J": 3971.8794775848464,
+    "stored_J": 100529.11434579146,
+    "residual_J": 1.2302189134061337E-7
+  },
+  "thermalInput": "MotorCAD_EM61_step3_thermal/EM61_3615rpm_热网络.mat",
+  "electricalInput": "MotorCAD_EM61_step4_temperature/EM61_温度维查表.mat",
+  "mechanicalModel": "traction_leaf2012_cold25.slx",
+  "matlabRelease": "2025a",
+  "fixedThermalNetworkRPM": 3615,
+  "sampleCount": 90001,
+  "integrationStep_s": 0.01999999999998181,
+  "refinedIntegrationStep_s": 0.0099999999999909051,
+  "refinementMaxNodeDifference_C": 0.00023178749550822886,
+  "refinementLossDifference_Wh": -0.0013862136050164509,
+  "refinedThermalClosure": {
+    "generated_J": 307484.75379792147,
+    "coolant_J": 202984.95872588168,
+    "ambient_J": 3971.8027229468707,
+    "stored_J": 100527.9923486996,
+    "residual_J": 3.93338268622756E-7
+  },
+  "minimumTorqueMargin_Nm": 54.557621140865848,
+  "torqueLimitedSamples": 0,
+  "windingHeatNodeIds": [
+    335,
+    341,
+    350,
+    358,
+    364,
+    373
+  ],
+  "fixedNodeIds": [
+    0,
+    132
+  ],
+  "minimumLookupTemperature_C": 25,
+  "maximumLookupTemperature_C": 28.204056191024868
+}

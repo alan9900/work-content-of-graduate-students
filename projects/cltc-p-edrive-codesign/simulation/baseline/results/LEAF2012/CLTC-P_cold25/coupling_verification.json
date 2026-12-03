@@ -1,0 +1,32 @@
+{
+  "matlabRelease": "2025a",
+  "warm": {
+    "temperature_C": 65,
+    "model": "traction_leaf2012_gear_thermal.slx",
+    "samples": 90001,
+    "interfacePasses": 2,
+    "maxCasingMismatch_C": 2.0005899159514229E-7,
+    "zeroTimeMotorAndGear_C": 65,
+    "noRegen_Wh": 0,
+    "maxSpeedError_kph": 0.75778988097046807,
+    "electromechanicalBalanceResidual_Wh": 2.4158453015843406E-13,
+    "motorThermalBalanceResidual_J": 1.050066202878952E-7,
+    "gearThermalBalanceResidual_Wh": 0.0049410812184973452
+  },
+  "cold": {
+    "temperature_C": 25,
+    "model": "traction_leaf2012_cold25.slx",
+    "samples": 90001,
+    "interfacePasses": 2,
+    "maxCasingMismatch_C": 4.0216718844021671E-12,
+    "zeroTimeMotorAndGear_C": 25,
+    "noRegen_Wh": 0,
+    "maxSpeedError_kph": 0.75778551783112769,
+    "electromechanicalBalanceResidual_Wh": -2.9842794901924208E-13,
+    "motorThermalBalanceResidual_J": 1.2302189134061337E-7,
+    "gearThermalBalanceResidual_Wh": 0.0042452584341745592
+  },
+  "housing_heat_boundary": "one-way from calculated EM61 casing to gearbox; shaft load is recomputed",
+  "motor_network": "Motor-CAD conductance and capacity export at 3615 rpm, 65 C and 6.5 L/min",
+  "coolant_flow_L_min": 6.5
+}

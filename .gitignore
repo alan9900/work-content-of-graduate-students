@@ -1,0 +1,14 @@
+# Local MATLAB and Simulink output
+_work/
+slprj/
+*.slxc
+*.asv
+*.slx.autosave
+
+# Local Python and editor output
+__pycache__/
+.pytest_cache/
+.venv/
+~$*
+.DS_Store
+Thumbs.db

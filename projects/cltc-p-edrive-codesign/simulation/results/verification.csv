@@ -1,0 +1,2 @@
+simulinkMaxAbsDiff,intervalCount,heatBalanceMax_W,driveBalanceMax_W,halfStepEnergyDelta_kWh,halfStepHotspotDelta_C,halfStepOilDelta_C,gearMapMaxAbs_W,gearMapRMSE_W,compromiseSimulinkMaxAbsDiff
+0,1800,6.33235686109401e-11,5.88668626733124e-07,3.15055156134836e-05,0.0121913169372192,-0.00605351865070958,5.55372894957418,2.25651839779251,0

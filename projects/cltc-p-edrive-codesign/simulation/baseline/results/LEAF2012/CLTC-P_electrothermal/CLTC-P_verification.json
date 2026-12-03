@@ -1,0 +1,72 @@
+{
+  "thermalNodes": 66,
+  "dynamicStates": 35,
+  "algebraicNodes": 29,
+  "fixedTemperatureNodes": 2,
+  "fastestTimeConstant_s": 0.18327741947184431,
+  "slowestTimeConstant_s": 1242.0093060750903,
+  "maxSteadyNodeError_C": 0.0049806201074176215,
+  "maxStepError_C": 0.18309244200202102,
+  "stepChannels": [
+    "winding_hotspot_C",
+    "winding_average_C",
+    "magnet_C",
+    "rotor_yoke_C",
+    "stator_yoke_C",
+    "housing_C",
+    "coolant_outlet_C"
+  ],
+  "stepErrorByChannel_C": [
+    0.16061553056110256,
+    0.18309244200202102,
+    0.018092510548086693,
+    0.018166140701040945,
+    0.057350528241002507,
+    0.029578668542086461,
+    0.012689613065944627
+  ],
+  "thermalInput": "MotorCAD_EM61_step3_thermal/EM61_3615rpm_热网络.mat",
+  "electricalInput": "MotorCAD_EM61_step4_temperature/EM61_温度维查表.mat",
+  "mechanicalModel": "traction_leaf2012.slx",
+  "matlabRelease": "2025a",
+  "initialNodeTemperature_C": 65,
+  "ambient_C": 65,
+  "coolantInlet_C": 65,
+  "coolantFlow_L_min": 6.5,
+  "fixedThermalNetworkRPM": 3615,
+  "sampleCount": 90001,
+  "integrationStep_s": 0.01999999999998181,
+  "refinedIntegrationStep_s": 0.0099999999999909051,
+  "refinementMaxNodeDifference_C": 0.00027674378809194877,
+  "refinementLossDifference_Wh": -0.0016373479140270319,
+  "thermalClosure": {
+    "generated_J": 289540.46701650706,
+    "coolant_J": 193127.9471262845,
+    "ambient_J": 3785.3522325597933,
+    "stored_J": 92627.167657553466,
+    "residual_J": 1.0927033144980669E-7
+  },
+  "refinedThermalClosure": {
+    "generated_J": 289534.57256401656,
+    "coolant_J": 193123.42370258522,
+    "ambient_J": 3785.2605303928231,
+    "stored_J": 92625.88833065459,
+    "residual_J": 3.83937731385231E-7
+  },
+  "minimumTorqueMargin_Nm": 56.01327316277218,
+  "torqueLimitedSamples": 0,
+  "windingHeatNodeIds": [
+    335,
+    341,
+    350,
+    358,
+    364,
+    373
+  ],
+  "fixedNodeIds": [
+    0,
+    132
+  ],
+  "minimumLookupTemperature_C": 65,
+  "maximumLookupTemperature_C": 67.997210561163087
+}

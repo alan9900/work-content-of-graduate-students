@@ -1,0 +1,8 @@
+channel,max_abs_error_C
+winding_hotspot_C,0.160615530561103
+winding_average_C,0.183092442002021
+magnet_C,0.0180925105480867
+rotor_yoke_C,0.0181661407010409
+stator_yoke_C,0.0573505282410025
+housing_C,0.0295786685420865
+coolant_outlet_C,0.0126896130659446

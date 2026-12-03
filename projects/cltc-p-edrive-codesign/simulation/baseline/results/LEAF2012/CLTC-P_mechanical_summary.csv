@@ -1,0 +1,2 @@
+cycle,repeat,duration_s,ref_distance_km,distance_km,max_error_kph,rms_error_kph,torque_clipping_s,peak_motor_rpm,peak_motor_torque_Nm,peak_shaft_kW,shaft_kWh
+CLTC-P,1,1800,14.47975,14.483173114963,0.757795682321204,0.12736323158718,0,7617.36806242048,128.421416093277,39.8076820768826,1.7629907127809
