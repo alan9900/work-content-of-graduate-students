@@ -6,6 +6,7 @@
 | --- | --- |
 | 开题报告 | [公开版 PDF](proposal/开题报告_公开版.pdf) |
 | 研究内容、阶段安排与完成情况 | [研究内容与阶段进度](proposal/研究内容与阶段进度.md) |
+| 参考文献与文献导读 | [参考文献资料](references/) |
 | MATLAB/Simulink 工程及复算步骤 | [仿真工程说明](simulation/) · [所需输入和待补数据](simulation/输入数据清单.md) |
 | 当前折中方案与逐秒温度耦合模型 | [折中方案模型](simulation/cltcp_nsga2_staged.slx) · [温度耦合模型](simulation/cltcp_thermal_coupled.slx) |
 | 技术报告与小论文 | [技术报告 Word](simulation/reports/电驱动协同优化技术报告_目标修订版.docx) · [小论文 Word](simulation/reports/电驱动协同优化小论文_目标修订版.docx) · [Markdown 源稿和图表](simulation/reports/) |
