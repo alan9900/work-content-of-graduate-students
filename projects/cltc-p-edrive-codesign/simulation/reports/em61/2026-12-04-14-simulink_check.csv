@@ -1,0 +1,3 @@
+design,inlet_C,step_s,intervals,matlab_kWh,simulink_kWh,simulinkMinusMatlab_Wh,maxTraceAbsDiff
+previous,57,1,1800,1.89401607375907,1.89401607375907,0,0
+staged,57,1,1800,1.89398688893934,1.89398688893934,0,0
