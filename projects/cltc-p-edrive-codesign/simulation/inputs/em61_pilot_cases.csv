@@ -1,0 +1,7 @@
+case_id,design_stack_mm,design_gap_mm,magnet_C,winding_C,rpm,shaft_torque_Nm,trace_end_s,reason
+cold_copper,146,1.22,30,65,316.013278058366,183.400903363438,958,peak_cycle_copper_loss
+cold_tooth,146,1.22,30,65,5318.33198964894,65.4944260348451,1729,peak_cycle_stator_tooth_loss
+cold_voltage,146,1.22,30,65,5585.35096103159,30.4012159594844,1717,peak_speed_near_line_voltage_limit
+warm_copper,146,1.22,70,65,316.013278058366,183.400903363438,958,peak_cycle_copper_loss
+warm_tooth,146,1.22,70,65,5318.33198964894,65.4944260348451,1729,peak_cycle_stator_tooth_loss
+warm_voltage,146,1.22,70,65,5585.35096103159,30.4012159594844,1717,peak_speed_near_line_voltage_limit

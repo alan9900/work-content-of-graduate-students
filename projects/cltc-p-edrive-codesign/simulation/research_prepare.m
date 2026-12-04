@@ -20,6 +20,25 @@ a.meanTorque = a.refMean*a.torqueScale;
 a.ripple = a.refRipple*x(2)^(-c.rippleGapExponent);
 a.score = 1/(c.scoreWeights*[a.refMean/a.meanTorque;a.ripple/a.refRipple]);
 e = load(fullfile(base,'MotorCAD_EM61_step4_temperature','EM61_温度维查表.mat'));
+% Opt-in only. The archived map and all default entry points remain unchanged.
+a.mapLengthRatio = a.lengthRatio;
+a.mapFluxRatio = a.fluxRatio;
+a.mapTorqueScale = a.torqueScale;
+if isfield(c,'motorTemperatureMapFile') && strlength(string(c.motorTemperatureMapFile))>0
+    e = load(c.motorTemperatureMapFile,'lut','raw','metadata');
+    assert(strcmp(e.metadata.schema,'em61_temperature_map_v1'),'Expected a packed EM61 map.');
+    exact = isfield(c,'motorTemperatureMapExact') && c.motorTemperatureMapExact;
+    geom = [160,1];
+    if exact, geom = reshape(x(1:2),1,[]); end
+    assert(max(abs([e.metadata.stack_mm,e.metadata.gap_mm]-geom))<1e-8, ...
+        'EM61 map dimensions do not match the selected lookup geometry.');
+    if exact
+        % This file already represents the candidate. Do not scale its losses twice.
+        a.mapLengthRatio = 1;
+        a.mapFluxRatio = 1;
+        a.mapTorqueScale = 1;
+    end
+end
 l = e.lut;
 values = cat(4,l.copper_W,l.statorYoke_W,l.statorTooth_W,l.rotorYoke_W, ...
     l.rotorPole_W,l.magnet_W,l.current_Arms,l.lineVoltage_Vpeak,double(e.raw.labElectricalValid));

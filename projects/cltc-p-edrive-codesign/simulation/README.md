@@ -107,3 +107,7 @@ out = sim('cltcp_codesign');
 - [局部敏感性](results/sensitivity.csv)为其他变量固定时每单位输入变化对应的输出变化量；[代理留出误差](results/surrogate_holdout.csv)的单位与相应输出相同。误差只评价响应面对当前估算模型的逼近。
 - [数值核查](results/verification.csv)给出 MATLAB 与 Simulink 的逐项差异、机械和热平衡、半步长差及 16 个运行点与原生减速器损耗方程的抽查。基准工况步长由 1 s 减至 0.5 s 后，循环电能变化 0.000032 kWh，绕组热点变化 0.012 °C。16 点损耗查表的均方根误差约 2.26 W。
 - 作为独立的工程内交叉参照，原正向冷启动模型记录电机端 1.90413 kWh、油温峰值 37.00 °C，本研究版为 1.91490 kWh 和 37.20 °C。两者的车速跟踪、时间离散和润滑温度处理不同。原输出见 `inputs/base_forward_reference.csv`。尚缺整机台架的能耗、传动损耗及瞬态温度数据。
+
+## EM61 温度图扩展
+
+新增温点的求解清单、CSV 打包及独立复算见 [EM61 全温域查表](EM61_temperature_map.md)。默认仍使用归档三温图。
